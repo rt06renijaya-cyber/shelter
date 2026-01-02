@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shelter Parkir RT 06</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ================= GLOBAL ================= */
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* ================= HEADER ================= */
+.header-elegant{
+    background:linear-gradient(135deg,#003636,#005c5c);
+    color:#fff;
+    padding:40px 20px;
+    border-bottom-left-radius:40px;
+    border-bottom-right-radius:40px;
+    text-align:center;
+}
+.header-elegant h1{
+    margin:0;
+    font-size:2em;
+}
+.header-elegant p{
+    margin-top:8px;
+    opacity:.9;
+}
+
+/* ================= CONTENT ================= */
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:30px 15px;
+}
+.section-title{
+    text-align:center;
+    font-size:1.8em;
+    color:#004d40;
+}
+.divider{
+    width:70px;
+    height:4px;
+    background:#28a745;
+    margin:15px auto 30px;
+    border-radius:2px;
+}
+
+/* ================= DENAH ================= */
+.denah-scroll{
+    width:100%;
+    overflow-x:auto;
+    padding-bottom:10px;
+}
+
+.denah-scale{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+/* FRAME DENAH (UKURAN ASLI) */
+.area{
+    position:relative;
+    width:880px;
+    height:600px;
+    background:#fff;
+    border:4px solid #1e1e1e;
+    border-radius:16px;
+    box-shadow:0 12px 30px rgba(0,0,0,.18);
+}
+
+/* SLOT & BLOK */
+.slot,.block{
+    position:absolute;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:8px;
+    font-weight:600;
+    color:#fff;
+}
+
+/* SLOT */
+.slot{
+    width:88px;
+    height:42px;
+    background:#e74c3c;
+}
+
+/* BLOK */
+.block{
+    width:180px;
+    height:58px;
+    background:linear-gradient(135deg,#111,#333);
+}
+
+/* POSISI */
+#balai{top:20px;left:40px;}
+#gudang{top:20px;right:40px;}
+
+#s8{top:20px;left:222px;}
+#s9{top:20px;left:316px;}
+#s10{top:20px;left:410px;}
+
+#s1{top:160px;left:40px;}
+#s2{top:210px;left:40px;}
+#s3{top:260px;left:40px;}
+#s4{top:310px;left:40px;}
+#s5{top:360px;left:40px;}
+#s6{top:410px;left:40px;}
+#s7{top:460px;left:40px;}
+
+#s11{top:170px;right:40px;}
+#s12{top:220px;right:40px;}
+#s13{top:270px;right:40px;}
+#s14{top:320px;right:40px;}
+#s15{top:370px;right:40px;}
+#s16{top:420px;right:40px;}
+
+#pintu{
+    position:absolute;
+    top:120px;
+    left:40px;
+    font-size:14px;
+    font-weight:600;
+    color:#111;
+}
+
+/* ================= RESPONSIVE ZOOM (REAL) ================= */
+@media(max-width:900px){
+    .area{ zoom:0.9; }
+}
+@media(max-width:768px){
+    .area{ zoom:0.75; }
+}
+@media(max-width:600px){
+    .area{ zoom:0.6; }
+}
+
+/* ================= FOOTER ================= */
+.footer{
+    margin-top:50px;
+    background:linear-gradient(135deg,#002e28,#004d40);
+    color:#e0ffff;
+    padding:30px 15px;
+    text-align:center;
+    border-top-left-radius:25px;
+    border-top-right-radius:25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header-elegant">
+    <h1>SHELTER PARKIR RT 06</h1>
+    <p>Monitoring & Manajemen Parkir Bulanan</p>
+</div>
+
+<div class="container">
+    <h2 class="section-title">Denah Parkir</h2>
+    <div class="divider"></div>
+
+    <div class="denah-scroll">
+        <div class="denah-scale">
+            <div class="area">
+
+                <div id="balai" class="block">Balai</div>
+                <div id="gudang" class="block">Gudang</div>
+
+                <div id="s8" class="slot">S8</div>
+                <div id="s9" class="slot">S9</div>
+                <div id="s10" class="slot">S10</div>
+
+                <div id="pintu">← Pintu Masuk</div>
+
+                <div id="s1" class="slot">S1</div>
+                <div id="s2" class="slot">S2</div>
+                <div id="s3" class="slot">S3</div>
+                <div id="s4" class="slot">S4</div>
+                <div id="s5" class="slot">S5</div>
+                <div id="s6" class="slot">S6</div>
+                <div id="s7" class="slot">S7</div>
+
+                <div id="s11" class="slot">S11</div>
+                <div id="s12" class="slot">S12</div>
+                <div id="s13" class="slot">S13</div>
+                <div id="s14" class="slot">S14</div>
+                <div id="s15" class="slot">S15</div>
+                <div id="s16" class="slot">S16</div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    © 2026 Sistem Parkir RT 06 Reni Jaya
+</div>
+
+</body>
+</html>
